@@ -84,3 +84,7 @@ echo $ok ? "Signed by Spottlab\n" : "NOT signed by Spottlab\n";'
 ```
 
 The key at the end is the `UPDATE_KEY` in `spottlab-connector.php`.
+
+## Licence
+
+GPL-2.0-or-later, as WordPress is. The full text is in `LICENSE`.
